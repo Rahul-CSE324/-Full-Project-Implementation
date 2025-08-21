@@ -33,17 +33,7 @@ It demonstrates end-to-end development — from planning, designing, coding, to 
 ## 📸 Demo Preview
 
 👉 View the project here:  
-<img width="1906" height="905" alt="image" src="https://github.com/user-attachments/assets/8130d52f-1c48-4c6e-95cb-ab4350b2320a" />
-
----
-
-##💡 Customization & Learning
-
-- 🎨 Modify styles: Play with colors, layouts, and animations.
-
-- ⚡ Enhance scripts: Add buttons, form validation, or dynamic effects.
-
-- 🧪 Experiment: Build new components with transitions &
+<img width="1913" height="914" alt="Screenshot 2025-08-21 205206" src="https://github.com/user-attachments/assets/f0fcde60-53cc-4a5b-976d-d866d861344c" />
 
 ---
 
